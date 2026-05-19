@@ -1,0 +1,8 @@
+# Project 2: Data Classification Using AI
+# DecodeLabs Industrial Training | Batch 2026
+
+scikit-learn>=1.0.0
+pandas>=1.3.0
+numpy>=1.21.0
+matplotlib>=3.4.0
+seaborn>=0.11.0
