@@ -91,7 +91,11 @@ Confusion Matrix:
  [ 0  9  0]
  [ 0  0 11]]
 ```
+## Results photo
 
+
+
+![Recommendation Results](confusion_matrix.png)
 ---
 
 ## Key Concepts
